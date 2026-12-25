@@ -1,0 +1,1110 @@
+{
+  "volume": {
+    "number": 35,
+    "repo": "engineering-mysteries-archive-35",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-35.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-Archive-35.zip",
+    "zip_sha256": "5126395b61d5d1c4a73de462c7620d7511a7b9fbb3d9dc0ea716e43420e401e5",
+    "zip_bytes": 408339650,
+    "source_bytes": 408259859,
+    "release_bytes": 807995710,
+    "files": 84,
+    "episodes": [
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327
+    ]
+  },
+  "episodes": [
+    {
+      "number": 312,
+      "title": "How LED Traffic Signal Modules Are Built",
+      "description": "High-level educational overview of an LED traffic signal optical module using authentic LED signal photos and real signal footage. Generic electronic assembly diagrams are clearly labeled. No wiring, timing, programming, safety bypass or installation instructions.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 29103987,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-312-Captions.srt",
+          "role": "captions",
+          "size": 2967,
+          "sha256": "19c9424394e1665d8883031a6af6ed83d3c3cba545dcdb5d5ea3ef986aaa1ad1",
+          "episode": 312,
+          "zip_path": "312/Engineering-Mysteries-312-Captions.srt",
+          "url": "media/312/Engineering-Mysteries-312-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-312-Credits.txt",
+          "role": "credits",
+          "size": 1770,
+          "sha256": "1230ffa5bc6d09e161e1e23c77001b75e43fb98c7b8c00decb2c1638610127cc",
+          "episode": 312,
+          "zip_path": "312/Engineering-Mysteries-312-Credits.txt",
+          "url": "media/312/Engineering-Mysteries-312-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-312-How-LED-Traffic-Light-Modules-Are-Made.mp4",
+          "role": "video",
+          "size": 28231124,
+          "sha256": "b0c0b9c348c027971dc8552c4406be66073755ad3a1ca08cce7a8cde298aa1f3",
+          "episode": 312,
+          "zip_path": "312/Engineering-Mysteries-312-How-LED-Traffic-Light-Modules-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-312-How-LED-Traffic-Light-Modules-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-312-Narration.txt",
+          "role": "narration",
+          "size": 1698,
+          "sha256": "b18db12ddb5dc63de07d08c5ae675722709c19d82c03e430cf91c84edbe12d5e",
+          "episode": 312,
+          "zip_path": "312/Engineering-Mysteries-312-Narration.txt",
+          "url": "media/312/Engineering-Mysteries-312-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-312-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 864627,
+          "sha256": "8f72d95717228875a1b4f7c68e4ea968ae4b1008cb4383028290a91a2941993a",
+          "episode": 312,
+          "zip_path": "312/Engineering-Mysteries-312-Thumbnail.jpg",
+          "url": "media/312/Engineering-Mysteries-312-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-312-YouTube.txt",
+          "role": "youtube",
+          "size": 1801,
+          "sha256": "fdd2c888d07482670df53ef2e810b4ecdf193c4c6c7eb7e60afeec55be341bf1",
+          "episode": 312,
+          "zip_path": "312/Engineering-Mysteries-312-YouTube.txt",
+          "url": "media/312/Engineering-Mysteries-312-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-312-How-LED-Traffic-Light-Modules-Are-Made.mp4",
+      "sha256": "b0c0b9c348c027971dc8552c4406be66073755ad3a1ca08cce7a8cde298aa1f3",
+      "bytes": 28231124,
+      "thumbnail": "media/312/Engineering-Mysteries-312-Thumbnail.jpg"
+    },
+    {
+      "number": 313,
+      "title": "Why Gloves Confuse Your Touchscreen",
+      "description": "Projected capacitive touchscreens sense tiny field changes from conductive fingers. Real sensor grids, touchscreen use, compatible gloves and capacitive styluses accompany labelled original diagrams illustrating the role of distance and conductive fabric.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9730553,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-Captions.srt",
+          "role": "captions",
+          "size": 3304,
+          "sha256": "8b83ff1625c74cb3da83cbe2420d08188a2957fb5f997a429200d2b91de9c155",
+          "episode": 313,
+          "zip_path": "313/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-Captions.srt",
+          "url": "media/313/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-Credits.txt",
+          "role": "credits",
+          "size": 1508,
+          "sha256": "0c55c150ee320e2e24cd36867da06f630d3981220e7e25868192372ed24dde61",
+          "episode": 313,
+          "zip_path": "313/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-Credits.txt",
+          "url": "media/313/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 233103,
+          "sha256": "6c06aafef401edb0766f0abb7bf53836304a944a465db09aa6647133ce0cb0e9",
+          "episode": 313,
+          "zip_path": "313/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-Thumbnail.jpg",
+          "url": "media/313/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-YouTube.txt",
+          "role": "youtube",
+          "size": 1857,
+          "sha256": "880aa1bf9cd0c66cc192cdc9cb5b99d0307726f471925085f25ab9c86ad75ec6",
+          "episode": 313,
+          "zip_path": "313/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-YouTube.txt",
+          "url": "media/313/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen.mp4",
+          "role": "video",
+          "size": 9490781,
+          "sha256": "5f2ce42d116e978f1435a4b72c952a9f7af835484a37bb51813ccd45c51b6660",
+          "episode": 313,
+          "zip_path": "313/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen.mp4",
+      "sha256": "5f2ce42d116e978f1435a4b72c952a9f7af835484a37bb51813ccd45c51b6660",
+      "bytes": 9490781,
+      "thumbnail": "media/313/Engineering-Mysteries-313-Why-Gloves-Confuse-Your-Touchscreen-Thumbnail.jpg"
+    },
+    {
+      "number": 314,
+      "title": "How Discarded Fishing Nets Become Recycled Nylon",
+      "description": "How suitable end-of-life nylon fishing nets can be collected, sorted, cleaned and regenerated as nylon feedstock. Genuine NOAA marine debris photography, a real nylon net and labeled generic manufacturing visuals. Recovered nets shown are not claimed to have entered the specific recycling process.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 32228745,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-314-Captions.srt",
+          "role": "captions",
+          "size": 2852,
+          "sha256": "cc5a712db7ae20b674760c36881d5411451791f2ea09ffd64491c6c004d88725",
+          "episode": 314,
+          "zip_path": "314/Engineering-Mysteries-314-Captions.srt",
+          "url": "media/314/Engineering-Mysteries-314-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-314-Credits.txt",
+          "role": "credits",
+          "size": 2450,
+          "sha256": "2d6eaf9b7884acb3ec58f8f7484bedce9487ef08f325ef4ec7446f033f2299ad",
+          "episode": 314,
+          "zip_path": "314/Engineering-Mysteries-314-Credits.txt",
+          "url": "media/314/Engineering-Mysteries-314-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-314-How-Fishing-Nets-Become-Recycled-Nylon.mp4",
+          "role": "video",
+          "size": 31516533,
+          "sha256": "26e3b7ce58a41cb166eaf33f4bc2e3f525495992af16f55bb295affb046e1cc1",
+          "episode": 314,
+          "zip_path": "314/Engineering-Mysteries-314-How-Fishing-Nets-Become-Recycled-Nylon.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-314-How-Fishing-Nets-Become-Recycled-Nylon.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-314-Narration.txt",
+          "role": "narration",
+          "size": 1685,
+          "sha256": "8eeb2fa756f89e48637c922e390c816d78536712589ac6763585bd0643fbd5fb",
+          "episode": 314,
+          "zip_path": "314/Engineering-Mysteries-314-Narration.txt",
+          "url": "media/314/Engineering-Mysteries-314-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-314-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 702710,
+          "sha256": "1ec214481108354a6a2d09a9b5cd2dc61d0ba21e1f911c812d2a1ec9feedb50b",
+          "episode": 314,
+          "zip_path": "314/Engineering-Mysteries-314-Thumbnail.jpg",
+          "url": "media/314/Engineering-Mysteries-314-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-314-YouTube.txt",
+          "role": "youtube",
+          "size": 2515,
+          "sha256": "12837bc26ea4a357b732ff0ae0b46764de1266c4999081c24905a63b6764e8f2",
+          "episode": 314,
+          "zip_path": "314/Engineering-Mysteries-314-YouTube.txt",
+          "url": "media/314/Engineering-Mysteries-314-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-314-How-Fishing-Nets-Become-Recycled-Nylon.mp4",
+      "sha256": "26e3b7ce58a41cb166eaf33f4bc2e3f525495992af16f55bb295affb046e1cc1",
+      "bytes": 31516533,
+      "thumbnail": "media/314/Engineering-Mysteries-314-Thumbnail.jpg"
+    },
+    {
+      "number": 315,
+      "title": "How Flat Steel Becomes a Corrugated Highway Guardrail",
+      "description": "High-level commercial manufacture of W-beam roadway barriers, featuring an actual guardrail roll-forming machine, real installed rails and clearly labeled general metal processing footage. No safety specifications, installation, modification or crash testing instructions.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 33082015,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-315-Captions.srt",
+          "role": "captions",
+          "size": 2800,
+          "sha256": "495f82f2ae70f19384689fbb9fbeee8838aaaf0dffb67087c131881777334b55",
+          "episode": 315,
+          "zip_path": "315/Engineering-Mysteries-315-Captions.srt",
+          "url": "media/315/Engineering-Mysteries-315-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-315-Credits.txt",
+          "role": "credits",
+          "size": 2336,
+          "sha256": "347ee9bb5543bbbff9656a9bab605d37297bfb674d9289fc30224d4fea3f2557",
+          "episode": 315,
+          "zip_path": "315/Engineering-Mysteries-315-Credits.txt",
+          "url": "media/315/Engineering-Mysteries-315-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-315-How-Steel-Highway-Guardrails-Are-Made.mp4",
+          "role": "video",
+          "size": 32158417,
+          "sha256": "9c5f483eed149eab293ebe9d8952bd62929b1cb92c5caa0e7e52c9aaa231e19b",
+          "episode": 315,
+          "zip_path": "315/Engineering-Mysteries-315-How-Steel-Highway-Guardrails-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-315-How-Steel-Highway-Guardrails-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-315-Narration.txt",
+          "role": "narration",
+          "size": 1667,
+          "sha256": "3281ba68d85885382338a28e4c8ffbbf2d947d23884f36f15ecdd7096fbb4356",
+          "episode": 315,
+          "zip_path": "315/Engineering-Mysteries-315-Narration.txt",
+          "url": "media/315/Engineering-Mysteries-315-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-315-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 914420,
+          "sha256": "6cb3e0b7b3acd018be9fb6e233879597494bc231423f5c1d062d74c86645ad3c",
+          "episode": 315,
+          "zip_path": "315/Engineering-Mysteries-315-Thumbnail.jpg",
+          "url": "media/315/Engineering-Mysteries-315-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-315-YouTube.txt",
+          "role": "youtube",
+          "size": 2375,
+          "sha256": "c430be765b083bbde872deed7dfccea88ef0b705218d6502c03ac56ebcac6018",
+          "episode": 315,
+          "zip_path": "315/Engineering-Mysteries-315-YouTube.txt",
+          "url": "media/315/Engineering-Mysteries-315-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-315-How-Steel-Highway-Guardrails-Are-Made.mp4",
+      "sha256": "9c5f483eed149eab293ebe9d8952bd62929b1cb92c5caa0e7e52c9aaa231e19b",
+      "bytes": 32158417,
+      "thumbnail": "media/315/Engineering-Mysteries-315-Thumbnail.jpg"
+    },
+    {
+      "number": 316,
+      "title": "China’s Bridge Hanging 565 Metres Above a River",
+      "description": "China’s Bridge Hanging 565 Metres Above a River. Genuine photographs and clearly labelled original conceptual diagrams explain this remarkable Chinese engineering project.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14638519,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-Captions.srt",
+          "role": "captions",
+          "size": 2133,
+          "sha256": "b3fc304bf9c61071920d9147358de393dea1bdfdef3c03898ebb0ce34bd0fb04",
+          "episode": 316,
+          "zip_path": "316/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-Captions.srt",
+          "url": "media/316/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-Credits.txt",
+          "role": "credits",
+          "size": 1461,
+          "sha256": "77de4a09586344f500dc331dc498ef0f910a5d4a64a76ce2d7b1cecaad471060",
+          "episode": 316,
+          "zip_path": "316/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-Credits.txt",
+          "url": "media/316/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 577307,
+          "sha256": "54592461f7a90626826b4eac71a0282fe3f0c18307d6e0e0f4934f1e8a2b120f",
+          "episode": 316,
+          "zip_path": "316/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-Thumbnail.jpg",
+          "url": "media/316/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-YouTube.txt",
+          "role": "youtube",
+          "size": 1789,
+          "sha256": "4ac2f745d942491781a83b347150775fbdbec5a138059a4380c5ddc612a540a8",
+          "episode": 316,
+          "zip_path": "316/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-YouTube.txt",
+          "url": "media/316/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River.mp4",
+          "role": "video",
+          "size": 14055829,
+          "sha256": "3d89916b87c4b3275d3c7335b55d892dccf5ee2ace64cf9e63fa9ce4bd52734f",
+          "episode": 316,
+          "zip_path": "316/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River.mp4",
+      "sha256": "3d89916b87c4b3275d3c7335b55d892dccf5ee2ace64cf9e63fa9ce4bd52734f",
+      "bytes": 14055829,
+      "thumbnail": "media/316/Engineering-Mysteries-316-Chinas-Bridge-Hanging-565-Metres-Above-a-River-Thumbnail.jpg"
+    },
+    {
+      "number": 317,
+      "title": "China’s Radio Telescope Changes Its Own Shape",
+      "description": "China’s Radio Telescope Changes Its Own Shape. Genuine photographs and clearly labelled original conceptual diagrams explain this remarkable Chinese engineering project.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11348439,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-Captions.srt",
+          "role": "captions",
+          "size": 2171,
+          "sha256": "99dc45650a0e30c0f9e6dc852a39ea2db396446f547552304a4edbf09feeb815",
+          "episode": 317,
+          "zip_path": "317/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-Captions.srt",
+          "url": "media/317/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-Credits.txt",
+          "role": "credits",
+          "size": 1533,
+          "sha256": "15a8fa64838d2b452acbb4f092bc6221a340bcba14ccfd3d7b334bf98cdcf44d",
+          "episode": 317,
+          "zip_path": "317/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-Credits.txt",
+          "url": "media/317/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 498913,
+          "sha256": "4ea54b3ce088e2c784394f0322206f1826a7de35b6ccf4b45ca9f18361e61dc0",
+          "episode": 317,
+          "zip_path": "317/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-Thumbnail.jpg",
+          "url": "media/317/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-YouTube.txt",
+          "role": "youtube",
+          "size": 1857,
+          "sha256": "4c5dd0e8eb778fa39382f99bb820d54f3fa6041f51e05e8ccddf72f317939fd7",
+          "episode": 317,
+          "zip_path": "317/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-YouTube.txt",
+          "url": "media/317/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape.mp4",
+          "role": "video",
+          "size": 10843965,
+          "sha256": "290ad8ea17f1ebbd3d4bc15e28c95297a28daec44802a945d270a64bc9f800dc",
+          "episode": 317,
+          "zip_path": "317/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape.mp4",
+      "sha256": "290ad8ea17f1ebbd3d4bc15e28c95297a28daec44802a945d270a64bc9f800dc",
+      "bytes": 10843965,
+      "thumbnail": "media/317/Engineering-Mysteries-317-Chinas-Radio-Telescope-Changes-Its-Own-Shape-Thumbnail.jpg"
+    },
+    {
+      "number": 318,
+      "title": "China’s Railway That Keeps Its Ground Frozen",
+      "description": "China’s Railway That Keeps Its Ground Frozen. Genuine photographs and clearly labelled original conceptual diagrams explain this remarkable Chinese engineering project.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10365684,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-Captions.srt",
+          "role": "captions",
+          "size": 2217,
+          "sha256": "a18875d617c4c90330ac2cbe678ba3ad5975a4469b6d3a9a80d6fded9fd85c34",
+          "episode": 318,
+          "zip_path": "318/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-Captions.srt",
+          "url": "media/318/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-Credits.txt",
+          "role": "credits",
+          "size": 1503,
+          "sha256": "776b2435cff00692eb99d460957228a2fc26ec943e86cd56601d2410c57b06f2",
+          "episode": 318,
+          "zip_path": "318/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-Credits.txt",
+          "url": "media/318/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 367594,
+          "sha256": "4ef8123952ebb361d0e963845044148d69c0b2d65c54538e6fb36a025e1b5afe",
+          "episode": 318,
+          "zip_path": "318/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-Thumbnail.jpg",
+          "url": "media/318/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-YouTube.txt",
+          "role": "youtube",
+          "size": 1825,
+          "sha256": "b18a0d33a40b11b5de902ac29ad2558a6c3a93fada91b8bd203bba24f8d6b65b",
+          "episode": 318,
+          "zip_path": "318/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-YouTube.txt",
+          "url": "media/318/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen.mp4",
+          "role": "video",
+          "size": 9992545,
+          "sha256": "d0d08199a2e23da2e17ed8758ebe5fb130782e7a1041b1a5a2b53f442a6bd5e5",
+          "episode": 318,
+          "zip_path": "318/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen.mp4",
+      "sha256": "d0d08199a2e23da2e17ed8758ebe5fb130782e7a1041b1a5a2b53f442a6bd5e5",
+      "bytes": 9992545,
+      "thumbnail": "media/318/Engineering-Mysteries-318-Chinas-Railway-That-Keeps-Its-Ground-Frozen-Thumbnail.jpg"
+    },
+    {
+      "number": 319,
+      "title": "How China Built a Bridge 164 Kilometres Long",
+      "description": "How China Built a Bridge 164 Kilometres Long. Genuine photographs and clearly labelled original conceptual diagrams explain this remarkable Chinese engineering project.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11098077,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-Captions.srt",
+          "role": "captions",
+          "size": 2302,
+          "sha256": "2bc9665c6535295b2da18e34f63fb3f60ea45415ee9da3b0a34b21f66d3f5047",
+          "episode": 319,
+          "zip_path": "319/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-Captions.srt",
+          "url": "media/319/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-Credits.txt",
+          "role": "credits",
+          "size": 2133,
+          "sha256": "6fa6520c0c483eec408877c9bed5364a76ec3a5cd5ea85c69cc04187c5c7ae13",
+          "episode": 319,
+          "zip_path": "319/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-Credits.txt",
+          "url": "media/319/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 246941,
+          "sha256": "f193aa5daff6445c6aa9632b522e1e38f19ca6098325b6f572a838a73a1808a7",
+          "episode": 319,
+          "zip_path": "319/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-Thumbnail.jpg",
+          "url": "media/319/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-YouTube.txt",
+          "role": "youtube",
+          "size": 2451,
+          "sha256": "ddd55fc096842ad9ff51c1b94bcdec3cbb2b0bf2c0da1decf80762f399bbc834",
+          "episode": 319,
+          "zip_path": "319/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-YouTube.txt",
+          "url": "media/319/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long.mp4",
+          "role": "video",
+          "size": 10844250,
+          "sha256": "4dbf9bbf9773d549e914ce693978b23a552d913df8e88743dccc73c08f590d6b",
+          "episode": 319,
+          "zip_path": "319/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long.mp4",
+      "sha256": "4dbf9bbf9773d549e914ce693978b23a552d913df8e88743dccc73c08f590d6b",
+      "bytes": 10844250,
+      "thumbnail": "media/319/Engineering-Mysteries-319-How-China-Built-a-Bridge-164-Kilometres-Long-Thumbnail.jpg"
+    },
+    {
+      "number": 320,
+      "title": "China: Why Beijing Daxing Airport Looks Like a Starfish",
+      "description": "A factual engineering story about Why Beijing Daxing Airport Looks Like a Starfish, with genuine credited imagery and labeled original conceptual illustrations.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 36780987,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-320-Captions.srt",
+          "role": "captions",
+          "size": 2731,
+          "sha256": "ffa4a8cf1f8d40590ca9de720fc45ab1bfb3b97add1a5cc797c01f60889a2e26",
+          "episode": 320,
+          "zip_path": "320/Engineering-Mysteries-320-Captions.srt",
+          "url": "media/320/Engineering-Mysteries-320-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-320-China-Daxing-Airport-Radial-Roof.mp4",
+          "role": "video",
+          "size": 36029520,
+          "sha256": "54084a3bee1701b902b2947bc571fc65f981abfe3d33bdb22a4864528dca8816",
+          "episode": 320,
+          "zip_path": "320/Engineering-Mysteries-320-China-Daxing-Airport-Radial-Roof.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-320-China-Daxing-Airport-Radial-Roof.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-320-Credits.txt",
+          "role": "credits",
+          "size": 2890,
+          "sha256": "eba7bf59825da344e05029bbfa4df4f4555c9f3983fb52a55874686cffd49f74",
+          "episode": 320,
+          "zip_path": "320/Engineering-Mysteries-320-Credits.txt",
+          "url": "media/320/Engineering-Mysteries-320-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-320-Narration.txt",
+          "role": "narration",
+          "size": 1700,
+          "sha256": "d7215da67b25c0c823a98732ea74572177ec3cd989e35023557d8206d5194a04",
+          "episode": 320,
+          "zip_path": "320/Engineering-Mysteries-320-Narration.txt",
+          "url": "media/320/Engineering-Mysteries-320-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-320-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 741442,
+          "sha256": "7ad3d2f7331136cc5414351001d9cd0ab6b46c6f63dd2904db6a825b86037859",
+          "episode": 320,
+          "zip_path": "320/Engineering-Mysteries-320-Thumbnail.jpg",
+          "url": "media/320/Engineering-Mysteries-320-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-320-YouTube.txt",
+          "role": "youtube",
+          "size": 2704,
+          "sha256": "55489a36094025baa952672bb2ce5f96e8a204b519c0bde064657b1f93af7e51",
+          "episode": 320,
+          "zip_path": "320/Engineering-Mysteries-320-YouTube.txt",
+          "url": "media/320/Engineering-Mysteries-320-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-320-China-Daxing-Airport-Radial-Roof.mp4",
+      "sha256": "54084a3bee1701b902b2947bc571fc65f981abfe3d33bdb22a4864528dca8816",
+      "bytes": 36029520,
+      "thumbnail": "media/320/Engineering-Mysteries-320-Thumbnail.jpg"
+    },
+    {
+      "number": 321,
+      "title": "China: Why Does a Train Pass Through This Building?",
+      "description": "Actual Liziba station train footage and real photographs, with original diagrams explaining the independent track support.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 35418459,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-321-Captions.srt",
+          "role": "captions",
+          "size": 2840,
+          "sha256": "4ebc06128f7905ed70706d7066e5708179ea6f88d61b3b59cc9e8ea1b08da9b0",
+          "episode": 321,
+          "zip_path": "321/Engineering-Mysteries-321-Captions.srt",
+          "url": "media/321/Engineering-Mysteries-321-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-321-China-Liziba-Train-Through-a-Building.mp4",
+          "role": "video",
+          "size": 35023735,
+          "sha256": "d40ffc305efda094281250e3c00cb98e8321a01c62f71906d773e881ce0659c5",
+          "episode": 321,
+          "zip_path": "321/Engineering-Mysteries-321-China-Liziba-Train-Through-a-Building.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-321-China-Liziba-Train-Through-a-Building.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-321-Credits.txt",
+          "role": "credits",
+          "size": 1236,
+          "sha256": "b71eb1320c61819221c269abd480caa095545dc5cc87fc6c7c04901c4d8ec7d1",
+          "episode": 321,
+          "zip_path": "321/Engineering-Mysteries-321-Credits.txt",
+          "url": "media/321/Engineering-Mysteries-321-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-321-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 389141,
+          "sha256": "90cbca35936dc1f65091b58865aa1252295cbbf36713664bc3521005a4d30bb2",
+          "episode": 321,
+          "zip_path": "321/Engineering-Mysteries-321-Thumbnail.jpg",
+          "url": "media/321/Engineering-Mysteries-321-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-321-YouTube.txt",
+          "role": "youtube",
+          "size": 1507,
+          "sha256": "52ee5644ebf459926af8990a5d0e618929b86a8092fd8ac9440d6a036d5c0ff4",
+          "episode": 321,
+          "zip_path": "321/Engineering-Mysteries-321-YouTube.txt",
+          "url": "media/321/Engineering-Mysteries-321-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-321-China-Liziba-Train-Through-a-Building.mp4",
+      "sha256": "d40ffc305efda094281250e3c00cb98e8321a01c62f71906d773e881ce0659c5",
+      "bytes": 35023735,
+      "thumbnail": "media/321/Engineering-Mysteries-321-Thumbnail.jpg"
+    },
+    {
+      "number": 322,
+      "title": "China: How Is This Glass Bridge Strong Enough?",
+      "description": "Genuine Zhangjiajie bridge photography and original structural diagrams explain laminated glass and suspended steel framing.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 45308503,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-322-Captions.srt",
+          "role": "captions",
+          "size": 2850,
+          "sha256": "896b59822e33c1eaa7d34ae731147ba253301dc6d50ca20b5196cf4e10351234",
+          "episode": 322,
+          "zip_path": "322/Engineering-Mysteries-322-Captions.srt",
+          "url": "media/322/Engineering-Mysteries-322-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-322-China-Zhangjiajie-Glass-Bridge-Engineering.mp4",
+          "role": "video",
+          "size": 44569827,
+          "sha256": "3ecd6bb30e5a1ac22635c57bc3d207567038ff1d50fc2627de63daf7c2386a8b",
+          "episode": 322,
+          "zip_path": "322/Engineering-Mysteries-322-China-Zhangjiajie-Glass-Bridge-Engineering.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-322-China-Zhangjiajie-Glass-Bridge-Engineering.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-322-Credits.txt",
+          "role": "credits",
+          "size": 1552,
+          "sha256": "b01a7a8a9765e96f2c212a138fa0315cac28571243c4e8e28fda1df5febd00a1",
+          "episode": 322,
+          "zip_path": "322/Engineering-Mysteries-322-Credits.txt",
+          "url": "media/322/Engineering-Mysteries-322-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-322-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 732454,
+          "sha256": "e5a27370c88070269a0b4626b7992201ac9d5dd8db75fb6da6f847102338ccd5",
+          "episode": 322,
+          "zip_path": "322/Engineering-Mysteries-322-Thumbnail.jpg",
+          "url": "media/322/Engineering-Mysteries-322-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-322-YouTube.txt",
+          "role": "youtube",
+          "size": 1820,
+          "sha256": "8d44d3ba765dfea567582ef053c35852b57e7f4ea20170888c00baf7fd198508",
+          "episode": 322,
+          "zip_path": "322/Engineering-Mysteries-322-YouTube.txt",
+          "url": "media/322/Engineering-Mysteries-322-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-322-China-Zhangjiajie-Glass-Bridge-Engineering.mp4",
+      "sha256": "3ecd6bb30e5a1ac22635c57bc3d207567038ff1d50fc2627de63daf7c2386a8b",
+      "bytes": 44569827,
+      "thumbnail": "media/322/Engineering-Mysteries-322-Thumbnail.jpg"
+    },
+    {
+      "number": 323,
+      "title": "China: How Can an Elevator Lift an Entire Ship?",
+      "description": "Authentic 2026 Three Gorges ship lift exterior and interior photographs, with original conceptual diagrams of ship chamber and counterweights.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 39910391,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-323-Captions.srt",
+          "role": "captions",
+          "size": 2764,
+          "sha256": "9771baea8b8ecf228730a1283d3f5a2196e54abae596da5549b39bec48d5bb40",
+          "episode": 323,
+          "zip_path": "323/Engineering-Mysteries-323-Captions.srt",
+          "url": "media/323/Engineering-Mysteries-323-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-323-China-Three-Gorges-Ship-Elevator.mp4",
+          "role": "video",
+          "size": 39351440,
+          "sha256": "9bcb108d6ffa243d38ca66120e5619a400c65a261c44db5452f8e02141385372",
+          "episode": 323,
+          "zip_path": "323/Engineering-Mysteries-323-China-Three-Gorges-Ship-Elevator.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-323-China-Three-Gorges-Ship-Elevator.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-323-Credits.txt",
+          "role": "credits",
+          "size": 1241,
+          "sha256": "7656d94dc76d454ea89f486696b8543f3283a23f05019d5963303fa4200e872e",
+          "episode": 323,
+          "zip_path": "323/Engineering-Mysteries-323-Credits.txt",
+          "url": "media/323/Engineering-Mysteries-323-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-323-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 553418,
+          "sha256": "fa38aac43becc7c4ed39ab5cdb73a34608f08f6b1933fedd2a3d6dadfa81fd31",
+          "episode": 323,
+          "zip_path": "323/Engineering-Mysteries-323-Thumbnail.jpg",
+          "url": "media/323/Engineering-Mysteries-323-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-323-YouTube.txt",
+          "role": "youtube",
+          "size": 1528,
+          "sha256": "68d47c16fb3562550ef96695b7dd102560dadb6b5f7be8b95a3409d0765c99e4",
+          "episode": 323,
+          "zip_path": "323/Engineering-Mysteries-323-YouTube.txt",
+          "url": "media/323/Engineering-Mysteries-323-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-323-China-Three-Gorges-Ship-Elevator.mp4",
+      "sha256": "9bcb108d6ffa243d38ca66120e5619a400c65a261c44db5452f8e02141385372",
+      "bytes": 39351440,
+      "thumbnail": "media/323/Engineering-Mysteries-323-Thumbnail.jpg"
+    },
+    {
+      "number": 324,
+      "title": "China: Why Did Engineers Build Islands in the Sea?",
+      "description": "Dated HZMB artificial island construction and aerial photographs, with distinct labeled Boundary Crossing Facility example.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 30218418,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-324-Captions.srt",
+          "role": "captions",
+          "size": 2853,
+          "sha256": "f0a2935a188201057ac66379e22ae07d4cfaf24348dea020b693901e8e60c3a1",
+          "episode": 324,
+          "zip_path": "324/Engineering-Mysteries-324-Captions.srt",
+          "url": "media/324/Engineering-Mysteries-324-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-324-China-Hong-Kong-Zhuhai-Macao-Artificial-Islands.mp4",
+          "role": "video",
+          "size": 29809189,
+          "sha256": "162ac8ad3e4032390e83c802c3040b098eec75592875301aca1c9864e0d4bd06",
+          "episode": 324,
+          "zip_path": "324/Engineering-Mysteries-324-China-Hong-Kong-Zhuhai-Macao-Artificial-Islands.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-324-China-Hong-Kong-Zhuhai-Macao-Artificial-Islands.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-324-Credits.txt",
+          "role": "credits",
+          "size": 1880,
+          "sha256": "9ced3d9b67de415dff7157f20e953f283f9e85314adbe5be91c21bca313e2a12",
+          "episode": 324,
+          "zip_path": "324/Engineering-Mysteries-324-Credits.txt",
+          "url": "media/324/Engineering-Mysteries-324-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-324-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 402345,
+          "sha256": "4a31cfa5904b479987a01c537922e0e2ad79ed4f9dfffa85e75fb37f16371de0",
+          "episode": 324,
+          "zip_path": "324/Engineering-Mysteries-324-Thumbnail.jpg",
+          "url": "media/324/Engineering-Mysteries-324-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-324-YouTube.txt",
+          "role": "youtube",
+          "size": 2151,
+          "sha256": "3eac6663ee91bf1f4567fe1c2a8e5a746a732b795a27c4844c787b15b994fe35",
+          "episode": 324,
+          "zip_path": "324/Engineering-Mysteries-324-YouTube.txt",
+          "url": "media/324/Engineering-Mysteries-324-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-324-China-Hong-Kong-Zhuhai-Macao-Artificial-Islands.mp4",
+      "sha256": "162ac8ad3e4032390e83c802c3040b098eec75592875301aca1c9864e0d4bd06",
+      "bytes": 29809189,
+      "thumbnail": "media/324/Engineering-Mysteries-324-Thumbnail.jpg"
+    },
+    {
+      "number": 325,
+      "title": "China: How the Xuanmen Bay Crescent Bridge Carries Traffic",
+      "description": "A factual construction story using credited archival and genuine project imagery with clearly labeled conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 22086971,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-325-Captions.srt",
+          "role": "captions",
+          "size": 2821,
+          "sha256": "d32170dc7d5cea9b4b5a82b2af50ed282f7beb4203c5a0664ae6e9e229d41c1f",
+          "episode": 325,
+          "zip_path": "325/Engineering-Mysteries-325-Captions.srt",
+          "url": "media/325/Engineering-Mysteries-325-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-325-China-Xuanmen-Bay-Crescent-Bridge.mp4",
+          "role": "video",
+          "size": 21807466,
+          "sha256": "dd976f28102925fb0631eab9da51bb14d44826dc21e4c5083fd411609bdf377f",
+          "episode": 325,
+          "zip_path": "325/Engineering-Mysteries-325-China-Xuanmen-Bay-Crescent-Bridge.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-325-China-Xuanmen-Bay-Crescent-Bridge.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-325-Credits.txt",
+          "role": "credits",
+          "size": 1743,
+          "sha256": "f877ea0673a6b04524574dcca0732b0dcacc435b6fa47d0aece56e710618c833",
+          "episode": 325,
+          "zip_path": "325/Engineering-Mysteries-325-Credits.txt",
+          "url": "media/325/Engineering-Mysteries-325-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-325-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 273380,
+          "sha256": "866a27c3adc358d0bf8f070be19e8e0b8c742a5bc30e4c46a78eb693f7052493",
+          "episode": 325,
+          "zip_path": "325/Engineering-Mysteries-325-Thumbnail.jpg",
+          "url": "media/325/Engineering-Mysteries-325-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-325-YouTube.txt",
+          "role": "youtube",
+          "size": 1561,
+          "sha256": "b2268350c982c71c375e28ff6be514dfe5c6f8797d40ed47e05efb8733d022a8",
+          "episode": 325,
+          "zip_path": "325/Engineering-Mysteries-325-YouTube.txt",
+          "url": "media/325/Engineering-Mysteries-325-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-325-China-Xuanmen-Bay-Crescent-Bridge.mp4",
+      "sha256": "dd976f28102925fb0631eab9da51bb14d44826dc21e4c5083fd411609bdf377f",
+      "bytes": 21807466,
+      "thumbnail": "media/325/Engineering-Mysteries-325-Thumbnail.jpg"
+    },
+    {
+      "number": 326,
+      "title": "China: How Beijing Built the Bird’s Nest Stadium",
+      "description": "A factual construction story using credited archival and genuine project imagery with clearly labeled conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 21520296,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-326-Captions.srt",
+          "role": "captions",
+          "size": 2904,
+          "sha256": "a0aceaad88ee8df53e7802c74836c7be5618f81820b2cf04e7dc3be54c429ac4",
+          "episode": 326,
+          "zip_path": "326/Engineering-Mysteries-326-Captions.srt",
+          "url": "media/326/Engineering-Mysteries-326-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-326-China-Beijing-Birds-Nest-Stadium.mp4",
+          "role": "video",
+          "size": 21092586,
+          "sha256": "585ee15993c634ee57d3a42079706921047ffeb234ed28338b4ccda4f2bfd876",
+          "episode": 326,
+          "zip_path": "326/Engineering-Mysteries-326-China-Beijing-Birds-Nest-Stadium.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-326-China-Beijing-Birds-Nest-Stadium.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-326-Credits.txt",
+          "role": "credits",
+          "size": 2856,
+          "sha256": "e9531b9734f47156e95530c6256a356ce74dce035b8b16257c338a06327b3ef2",
+          "episode": 326,
+          "zip_path": "326/Engineering-Mysteries-326-Credits.txt",
+          "url": "media/326/Engineering-Mysteries-326-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-326-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 419276,
+          "sha256": "ef35d5cd6ae0ca5851e455a77fb40fc12acca72c812506a42b64aada43a498dd",
+          "episode": 326,
+          "zip_path": "326/Engineering-Mysteries-326-Thumbnail.jpg",
+          "url": "media/326/Engineering-Mysteries-326-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-326-YouTube.txt",
+          "role": "youtube",
+          "size": 2674,
+          "sha256": "ab44559d2f17bc1010e44ad6d670f33db1b3f67c792dbe0f7c8b97eb66bc5c95",
+          "episode": 326,
+          "zip_path": "326/Engineering-Mysteries-326-YouTube.txt",
+          "url": "media/326/Engineering-Mysteries-326-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-326-China-Beijing-Birds-Nest-Stadium.mp4",
+      "sha256": "585ee15993c634ee57d3a42079706921047ffeb234ed28338b4ccda4f2bfd876",
+      "bytes": 21092586,
+      "thumbnail": "media/326/Engineering-Mysteries-326-Thumbnail.jpg"
+    },
+    {
+      "number": 327,
+      "title": "China: How Macau Built a Hotel With Holes Through It",
+      "description": "A factual construction story using credited archival and genuine project imagery with clearly labeled conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 25419815,
+      "archive": "engineering-mysteries-archive-35",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-327-Captions.srt",
+          "role": "captions",
+          "size": 2929,
+          "sha256": "6be8ec0e58e5b1f76d5fc9de758a60e5b414af198020c73e6d75b0f23cad0e16",
+          "episode": 327,
+          "zip_path": "327/Engineering-Mysteries-327-Captions.srt",
+          "url": "media/327/Engineering-Mysteries-327-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-327-China-Macau-Morpheus-Exoskeleton.mp4",
+          "role": "video",
+          "size": 24838853,
+          "sha256": "abc18a0242514ecda08fe8cc75abfd643b5be524b710db64392e53bb91b45271",
+          "episode": 327,
+          "zip_path": "327/Engineering-Mysteries-327-China-Macau-Morpheus-Exoskeleton.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-327-China-Macau-Morpheus-Exoskeleton.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-327-Credits.txt",
+          "role": "credits",
+          "size": 2129,
+          "sha256": "af99b2cb68beb48d038bca843d7da2dcee1654035bf0809b4b6156ee41bb39bb",
+          "episode": 327,
+          "zip_path": "327/Engineering-Mysteries-327-Credits.txt",
+          "url": "media/327/Engineering-Mysteries-327-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-327-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 573957,
+          "sha256": "9e10a4e42565ccbbdbb031da3fb434f16251927ca48510f3ce1172ff3382b8fe",
+          "episode": 327,
+          "zip_path": "327/Engineering-Mysteries-327-Thumbnail.jpg",
+          "url": "media/327/Engineering-Mysteries-327-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-327-YouTube.txt",
+          "role": "youtube",
+          "size": 1947,
+          "sha256": "28df290a53ea414f5b16978ca084946139cdd0045fe53cbb8c0594d01a8db949",
+          "episode": 327,
+          "zip_path": "327/Engineering-Mysteries-327-YouTube.txt",
+          "url": "media/327/Engineering-Mysteries-327-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-35/releases/download/archive-v1/Engineering-Mysteries-327-China-Macau-Morpheus-Exoskeleton.mp4",
+      "sha256": "abc18a0242514ecda08fe8cc75abfd643b5be524b710db64392e53bb91b45271",
+      "bytes": 24838853,
+      "thumbnail": "media/327/Engineering-Mysteries-327-Thumbnail.jpg"
+    }
+  ]
+}
